@@ -1,0 +1,38 @@
+{
+  "name": "textdata",
+  "version": "1.0.0",
+  "title": "مكتبة textdata للغة APL",
+  "description": "كلمات عربية للغة APL تلف PIL, acp, aiohttp, aiosignal, attr, attrs, dotenv, fastapi, frozenlist, jiter, mcp, multidict, pathspec, propcache, proto, pydantic, rpds, uritemplate, wcwidth, yarl, zipp.",
+  "entry": "textdata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PIL",
+    "acp",
+    "aiohttp",
+    "aiosignal",
+    "attr",
+    "attrs",
+    "dotenv",
+    "fastapi",
+    "frozenlist",
+    "jiter",
+    "mcp",
+    "multidict",
+    "pathspec",
+    "propcache",
+    "proto",
+    "pydantic",
+    "rpds",
+    "uritemplate",
+    "wcwidth",
+    "yarl",
+    "zipp"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textdata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textdata"
+}
