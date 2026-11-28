@@ -26,7 +26,7 @@ pip install pillow agent-client-protocol aiohttp aiosignal attrs python-dotenv f
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `AMQP_DSN` | `pydantic.AmqpDsn` | دالة |
+| `بيانات_AMQP_DSN` | `pydantic.AmqpDsn` | دالة |
 | `API_مفتاح` | `fastapi.openapi.models.APIKey` | دالة |
 | `API_موجّه` | `fastapi.APIRouter` | دالة |
 | `GIF_صورة_إضافة_احصل_على_الرأس` | `PIL.GifImagePlugin.getheader` | دالة |
@@ -41,8 +41,8 @@ pip install pillow agent-client-protocol aiohttp aiosignal attrs python-dotenv f
 | `HTTP_غير_مُصرّح` | `aiohttp.web.HTTPUnauthorized` | دالة |
 | `HTTP_لا_وسّع` | `aiohttp.web.HTTPNotExtended` | دالة |
 | `HTTP_موجّه_خطأ_اطلب` | `aiohttp.web.HTTPMisdirectedRequest` | دالة |
-| `JSON` | `pydantic.Json` | دالة |
-| `LE` | `attr.validators.le` | دالة |
+| `بيانات_JSON` | `pydantic.Json` | دالة |
+| `بيانات_LE` | `attr.validators.le` | دالة |
 | `MCP_خادم_sse_تفويل_سياق` | `mcp.server.sse.authorization_context` | دالة |
 | `MCP_خادم_تصديق_مزوّد_تسجيل_خطأ` | `mcp.server.auth.provider.RegistrationError` | دالة |
 | `MCP_خادم_تصديق_مزوّد_جمّع_العنوان` | `mcp.server.auth.provider.urlunparse` | دالة |
@@ -52,7 +52,7 @@ pip install pillow agent-client-protocol aiohttp aiosignal attrs python-dotenv f
 | `PY_مفكّك` | `PIL.ImageFile.PyDecoder` | دالة |
 | `PY_مُرمِّز` | `PIL.ImageFile.PyCodec` | دالة |
 | `PY_مُرمِّز_حالة` | `PIL.ImageFile.PyCodecState` | دالة |
-| `S` | `attr.s` | دالة |
+| `بيانات_S` | `attr.s` | دالة |
 | `URL_استخلاص_مطلوب_خطأ` | `mcp.UrlElicitationRequiredError` | دالة |
 | `WS_خادم_مصافحة_خطأ` | `aiohttp.WSServerHandshakeError` | دالة |
 | `WS_رسالة_نوع_خطأ` | `aiohttp.WSMessageTypeError` | دالة |
