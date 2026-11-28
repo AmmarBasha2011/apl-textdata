@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها PIL، acp، aiohttp، aiosignal، attr، attrs، dotenv، fastapi، frozenlist، jiter، mcp، multidict، pathspec، propcache، proto، pydantic، rpds، uritemplate، wcwidth، yarl، zipp، فلازم تكون متسطبة:
 
 ```
-pip install PIL acp aiohttp aiosignal attr attrs dotenv fastapi frozenlist jiter mcp multidict pathspec propcache proto pydantic rpds uritemplate wcwidth yarl zipp
+pip install pillow agent-client-protocol aiohttp aiosignal attrs python-dotenv fastapi frozenlist jiter mcp multidict pathspec propcache proto-plus pydantic rpds-py uritemplate wcwidth yarl zipp
 ```
 
 ## الكلمات اللي بتضيفها
