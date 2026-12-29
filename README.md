@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة textdata للغة APL
 
 كلمات عربية للغة APL تلف PIL, acp, aiohttp, aiosignal, attr, attrs, dotenv, fastapi, frozenlist, jiter, mcp, multidict, pathspec, propcache, proto, pydantic, rpds, uritemplate, wcwidth, yarl, zipp.
